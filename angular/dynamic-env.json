@@ -1,0 +1,21 @@
+{
+  "production": true,
+  "application": {
+    "baseUrl":"https://vyungabpdms-web",
+    "name": "VyungAbpDMS",
+    "logoUrl": ""
+  },
+  "oAuthConfig": {
+    "issuer": "https://vyungabpdms-api/",
+    "redirectUri": "https://vyungabpdms",
+    "clientId": "VyungAbpDMS_App",
+    "responseType": "code",
+    "scope": "offline_access openid profile email phone"
+  },
+  "apis": {
+    "default": {
+      "url": "https://vyungabpdms-api",
+      "rootNamespace": "VyungAbpDMS"
+    }
+  }
+}

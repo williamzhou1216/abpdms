@@ -1,0 +1,21 @@
+{
+  "production": true,
+  "application": {
+    "baseUrl":"http://localhost:4200",
+    "name": "VyungAbpDMS",
+    "logoUrl": ""
+  },
+  "oAuthConfig": {
+    "issuer": "https://localhost:44325",
+    "redirectUri": "https://localhost:44325",
+    "clientId": "VyungAbpDMS_App",
+    "responseType": "code",
+    "scope": "offline_access openid profile email phone VyungAbpDMS"
+  },
+  "apis": {
+    "default": {
+      "url": "https://localhost:44325",
+      "rootNamespace": "VyungAbpDMS"
+    }
+  }
+}
